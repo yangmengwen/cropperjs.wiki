@@ -2,7 +2,7 @@
 > 先下载cropperjs，也可以直接npm cropperjs
 > 在组件里引入cropperjs，我是把他写成一个组件引用，需要的同学可以自行设计
 > 在需要的页面引入该组件
-`
+```
 <template>
 	<div id="demo">
 		<!-- 遮罩层 -->
@@ -23,5 +23,4 @@
 
 	</div>
 </template>
-
-`
+```
